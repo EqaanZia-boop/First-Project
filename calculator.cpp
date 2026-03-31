@@ -35,6 +35,13 @@ int main() {
         case '^':
            cout<< num1 << " ^ " << num2 << " = " << pow(num1,num2);
            break;
+        case '%':
+           if (num2 == 0) {
+                cout << "Error! Modulo by zero is not allowed.";
+            } else {
+                cout << num1 << " % " << num2 << " = " << (int)num1 % (int)num2;
+            }
+    break;
         default:
             // Error message for invalid operator
             cout << "Error! operator is not correct";
